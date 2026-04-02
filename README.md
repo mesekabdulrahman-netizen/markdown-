@@ -13,6 +13,7 @@
 * <sap>hochgestellt</sup>
 * `Code`
 * :heart:
+* :star:
 ###Sortierte Liste
 
 1. Java
@@ -23,3 +24,17 @@
 -[X] Java
 -[ ] ABAP
 [X] Python
+
+## Tabellen
+
+| Name  | Alter |  Geschlecht |
+| ---:  | :---  | :--------:  |
+|Peter  | 42    | m           |
+|Hans   | 33    | m           |
+|Lisa   | 18    | w           |
+
+
+## Links und Grafiken
+- [Tabellengenerator](https://www.tablesgenerator.com/)
+- [Emojicodes] (https://gist.github.com/rxaviers/7360908)
+- [Formatierung] (https://prettier.io/playground)
